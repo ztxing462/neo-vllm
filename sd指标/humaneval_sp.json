@@ -1,0 +1,151 @@
+{
+  "config": {
+    "endpoint": "tcp://127.0.0.1:8000",
+    "model": "local-model",
+    "dataset": "/root/autodl-tmp/nano-vllm-plus/data/HumanEval.jsonl",
+    "dataset_format": "jsonl",
+    "protocol": "prompt",
+    "prompt_field": "prompt",
+    "messages_field": "messages",
+    "turns_field": "turns",
+    "turn_index": 0,
+    "answer_field": "",
+    "system_prompt": "",
+    "stream": false,
+    "num_requests": 200,
+    "concurrency": 64,
+    "warmup": 16,
+    "max_tokens": 1024,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "timeout_ms": 120000,
+    "shuffle": false,
+    "seed": 1234,
+    "extra_json": "",
+    "save_json": "humaneval_sp.json"
+  },
+  "dataset_size": 164,
+  "benchmark_size": 200,
+  "summary": {
+    "total_requests": 200,
+    "success_requests": 200,
+    "failed_requests": 0,
+    "success_rate": 1.0,
+    "wall_time_s": 109.06843196973205,
+    "requests_per_s": 1.8337111516878017,
+    "avg_latency_ms": 30481.8533709459,
+    "p50_latency_ms": 30860.73105642572,
+    "p95_latency_ms": 35822.437355201684,
+    "p99_latency_ms": 37567.03022516332,
+    "avg_ttft_ms": NaN,
+    "p50_ttft_ms": NaN,
+    "p95_ttft_ms": NaN,
+    "total_output_tokens": 203000,
+    "output_tokens_per_s": 1861.2168189631186,
+    "total_speculative_proposed": 239890,
+    "total_speculative_accepted": 155265,
+    "speculative_acceptance_rate": 0.6472341489849515
+  },
+  "sample_results": [
+    {
+      "ok": true,
+      "latency_s": 16.99734735582024,
+      "ttft_s": null,
+      "output_tokens": 532,
+      "speculative_proposed": 730,
+      "speculative_accepted": 386,
+      "speculative_acceptance_rate": 0.5287671232876713,
+      "error": null,
+      "request_id": "w23-s23-lz4ksx",
+      "sample_index": 23,
+      "text_preview": "\n\n\nOkay, I need to write a Python function called strlen that returns the length of a given string. The function is supp",
+      "meta": {
+        "question_id": 24,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\ndef strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\""
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "latency_s": 20.992731974460185,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 890,
+      "speculative_accepted": 845,
+      "speculative_acceptance_rate": 0.949438202247191,
+      "error": null,
+      "request_id": "w42-s42-lebnm9",
+      "sample_index": 42,
+      "text_preview": "\n\n\ndef incr_list2(l: list):\n    \"\"\"Return list with elements incremented by 1.\n    >>> incr_list2([1, 2, 3])\n    [2, 3, ",
+      "meta": {
+        "question_id": 43,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\ndef incr_list(l: list):\n    \"\"\"Return list with elements incremented by 1.\n    >>> incr_list([1, 2, 3])\n    [2, 3, 4]\n    >>> incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123])\n    [6, 4, 6, 3, 4, 4, 10, 1, 124]\n    \"\"\""
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "latency_s": 23.453215456567705,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 985,
+      "speculative_accepted": 828,
+      "speculative_acceptance_rate": 0.8406091370558376,
+      "error": null,
+      "request_id": "w37-s37-82cxex",
+      "sample_index": 37,
+      "text_preview": " To solve this problem, we need to create a function that takes a list and returns a new list where the elements at even",
+      "meta": {
+        "question_id": 38,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\ndef sort_even(l: list):\n    \"\"\"This function takes a list l and returns a list l' such that\n    l' is identical to l in the odd indicies, while its values at the even indicies are equal\n    to the values of the even indicies of l, but sorted.\n    >>> sort_even([1, 2, 3])\n    [1, 2, 3]\n    >>> sort_even([5, 6, 3, 4])\n    [3, 6, 5, 4]\n    \"\"\""
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "latency_s": 23.756925185211003,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 995,
+      "speculative_accepted": 824,
+      "speculative_acceptance_rate": 0.828140703517588,
+      "error": null,
+      "request_id": "w53-s53-qpevzs",
+      "sample_index": 53,
+      "text_preview": "\n\n\ndef subtract(x: int, y: int):\n    \"\"\"Subtract two numbers x and y\n    >>> subtract(5, 3)\n    2\n    >>> subtract(7, 2)",
+      "meta": {
+        "question_id": 54,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\ndef add(x: int, y: int):\n    \"\"\"Add two numbers x and y\n    >>> add(2, 3)\n    5\n    >>> add(5, 7)\n    12\n    \"\"\""
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "latency_s": 25.221166343428195,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 1050,
+      "speculative_accepted": 818,
+      "speculative_acceptance_rate": 0.7790476190476191,
+      "error": null,
+      "request_id": "w63-s63-q5upsk",
+      "sample_index": 63,
+      "text_preview": " To solve this problem, we need to compute the n-th element of the FibFib number sequence, which is defined similarly to",
+      "meta": {
+        "question_id": 64,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\ndef fibfib(n: int):\n    \"\"\"The FibFib number sequence is a sequence similar to the Fibbonacci sequnece that's defined as follows:\n    fibfib(0) == 0\n    fibfib(1) == 0\n    fibfib(2) == 1\n    fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).\n    Please write a function to efficiently compute the n-th element of the fibfib number sequence.\n    >>> fibfib(1)\n    0\n    >>> fibfib(5)\n    4\n    >>> fibfib(8)\n    24\n    \"\"\""
+        ]
+      }
+    }
+  ]
+}

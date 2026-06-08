@@ -1,0 +1,151 @@
+{
+  "config": {
+    "endpoint": "tcp://127.0.0.1:8000",
+    "model": "local-model",
+    "dataset": "/root/autodl-tmp/nano-vllm-plus/data/HumanEval.jsonl",
+    "dataset_format": "jsonl",
+    "protocol": "prompt",
+    "prompt_field": "prompt",
+    "messages_field": "messages",
+    "turns_field": "turns",
+    "turn_index": 0,
+    "answer_field": "",
+    "system_prompt": "",
+    "stream": false,
+    "num_requests": 16,
+    "concurrency": 1,
+    "warmup": 3,
+    "max_tokens": 1024,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "timeout_ms": 120000,
+    "shuffle": false,
+    "seed": 1234,
+    "extra_json": "",
+    "save_json": "humaneval_sp2.json"
+  },
+  "dataset_size": 164,
+  "benchmark_size": 16,
+  "summary": {
+    "total_requests": 16,
+    "success_requests": 16,
+    "failed_requests": 0,
+    "success_rate": 1.0,
+    "wall_time_s": 233.4811094896868,
+    "requests_per_s": 0.06852802796325047,
+    "avg_latency_ms": 14592.400855384767,
+    "p50_latency_ms": 14019.781910814345,
+    "p95_latency_ms": 17361.64207314141,
+    "p99_latency_ms": 17403.710693726316,
+    "avg_ttft_ms": NaN,
+    "p50_ttft_ms": NaN,
+    "p95_ttft_ms": NaN,
+    "total_output_tokens": 16384,
+    "output_tokens_per_s": 70.17270063436848,
+    "total_speculative_proposed": 25205,
+    "total_speculative_accepted": 11361,
+    "speculative_acceptance_rate": 0.45074390001983733
+  },
+  "sample_results": [
+    {
+      "ok": true,
+      "latency_s": 13.615562903694808,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 1175,
+      "speculative_accepted": 792,
+      "speculative_acceptance_rate": 0.6740425531914893,
+      "error": null,
+      "request_id": "w0-s0-w43jfl",
+      "sample_index": 0,
+      "text_preview": "\n\n\nOkay, I need to complete the Python function called has_close_elements. The function takes a list of numbers and a th",
+      "meta": {
+        "question_id": 1,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\nfrom typing import List\n\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    \"\"\" Check if in given list of numbers, are any two numbers closer to each other than\n    given threshold.\n    >>> has_close_elements([1.0, 2.0, 3.0], 0.5)\n    False\n    >>> has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)\n    True\n    \"\"\""
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "latency_s": 13.677059731446207,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 1405,
+      "speculative_accepted": 742,
+      "speculative_acceptance_rate": 0.5281138790035588,
+      "error": null,
+      "request_id": "w0-s1-ha65pe",
+      "sample_index": 1,
+      "text_preview": "\n\n\nOkay, I need to solve this problem where I have to separate groups of parentheses from a string. Let me think about h",
+      "meta": {
+        "question_id": 2,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\nfrom typing import List\n\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    \"\"\" Input to this function is a string containing multiple groups of nested parentheses. Your goal is to\n    separate those group into separate strings and return the list of those.\n    Separate groups are balanced (each open brace is properly closed) and not nested within each other\n    Ignore any spaces in the input string.\n    >>> separate_paren_groups('( ) (( )) (( )( ))')\n    ['()', '(())', '(()())']\n    \"\"\""
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "latency_s": 14.072082811035216,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 1435,
+      "speculative_accepted": 738,
+      "speculative_acceptance_rate": 0.5142857142857142,
+      "error": null,
+      "request_id": "w0-s2-83ef6c",
+      "sample_index": 2,
+      "text_preview": "\n\n\nOkay, I need to write a Python function called truncate_number that takes a float and returns the decimal part. Let's",
+      "meta": {
+        "question_id": 3,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\ndef truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    >>> truncate_number(3.5)\n    0.5\n    \"\"\""
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "latency_s": 13.232018180191517,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 1205,
+      "speculative_accepted": 782,
+      "speculative_acceptance_rate": 0.6489626556016598,
+      "error": null,
+      "request_id": "w0-s3-r9et4w",
+      "sample_index": 3,
+      "text_preview": "\n\n\nOkay, I need to solve this problem where I have to check if the bank account balance ever goes below zero after a ser",
+      "meta": {
+        "question_id": 4,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\nfrom typing import List\n\n\ndef below_zero(operations: List[int]) -> bool:\n    \"\"\" You're given a list of deposit and withdrawal operations on a bank account that starts with\n    zero balance. Your task is to detect if at any point the balance of account fallls below zero, and\n    at that point function should return True. Otherwise it should return False.\n    >>> below_zero([1, 2, 3])\n    False\n    >>> below_zero([1, 2, -4, 5])\n    True\n    \"\"\""
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "latency_s": 14.233971041627228,
+      "ttft_s": null,
+      "output_tokens": 1024,
+      "speculative_proposed": 1075,
+      "speculative_accepted": 812,
+      "speculative_acceptance_rate": 0.7553488372093023,
+      "error": null,
+      "request_id": "w0-s4-rpm37b",
+      "sample_index": 4,
+      "text_preview": " To complete the `mean_absolute_deviation` function, we need to calculate the average of the absolute differences betwee",
+      "meta": {
+        "question_id": 5,
+        "category": "code",
+        "turns": [
+          "Please help me to complete this code, just output your codes directly.\n\n\nfrom typing import List\n\n\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    \"\"\" For a given list of input numbers, calculate Mean Absolute Deviation\n    around the mean of this dataset.\n    Mean Absolute Deviation is the average absolute difference between each\n    element and a centerpoint (mean in this case):\n    MAD = average | x - x_mean |\n    >>> mean_absolute_deviation([1.0, 2.0, 3.0, 4.0])\n    1.0\n    \"\"\""
+        ]
+      }
+    }
+  ]
+}

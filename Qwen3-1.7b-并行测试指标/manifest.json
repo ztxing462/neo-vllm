@@ -1,0 +1,125 @@
+{
+  "model_path": "/root/autodl-tmp/models/Qwen3-1.7B",
+  "output_dir": "reports/parallel_sweep",
+  "configs": [
+    {
+      "config": "dp1_tp1",
+      "dp": 1,
+      "tp": 1,
+      "gpu_ids": [
+        0
+      ],
+      "json_path": "reports/parallel_sweep/dp1_tp1.json",
+      "returncode": 0,
+      "prefill_tok_s_mean": 41901.2416,
+      "decode_tok_s_mean": 4164.9248,
+      "end_to_end_tok_s_mean": 2906.0434,
+      "ttft_ms_mean": 1812.4994,
+      "tpot_ms_mean": 31.6823,
+      "gpu_peak_memory_mb": 23485.0,
+      "gpu_peak_util_pct": 98.0,
+      "profiler": null
+    },
+    {
+      "config": "dp1_tp2",
+      "dp": 1,
+      "tp": 2,
+      "gpu_ids": [
+        0,
+        1
+      ],
+      "json_path": "reports/parallel_sweep/dp1_tp2.json",
+      "returncode": 0,
+      "prefill_tok_s_mean": 21293.4677,
+      "decode_tok_s_mean": 3645.9952,
+      "end_to_end_tok_s_mean": 1784.3311,
+      "ttft_ms_mean": 3516.7071,
+      "tpot_ms_mean": 56.8658,
+      "gpu_peak_memory_mb": 24095.0,
+      "gpu_peak_util_pct": 100.0,
+      "profiler": null
+    },
+    {
+      "config": "dp1_tp4",
+      "dp": 1,
+      "tp": 4,
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "json_path": "reports/parallel_sweep/dp1_tp4.json",
+      "returncode": 0,
+      "prefill_tok_s_mean": 21056.309,
+      "decode_tok_s_mean": 3890.6966,
+      "end_to_end_tok_s_mean": 1820.1307,
+      "ttft_ms_mean": 3515.1877,
+      "tpot_ms_mean": 55.5743,
+      "gpu_peak_memory_mb": 24125.0,
+      "gpu_peak_util_pct": 100.0,
+      "profiler": null
+    },
+    {
+      "config": "dp2_tp1",
+      "dp": 2,
+      "tp": 1,
+      "gpu_ids": [
+        0,
+        1
+      ],
+      "json_path": "reports/parallel_sweep/dp2_tp1.json",
+      "returncode": 0,
+      "prefill_tok_s_mean": 56694.7747,
+      "decode_tok_s_mean": 3172.6931,
+      "end_to_end_tok_s_mean": 2357.5342,
+      "ttft_ms_mean": 1475.4521,
+      "tpot_ms_mean": 37.1032,
+      "gpu_peak_memory_mb": 22611.0,
+      "gpu_peak_util_pct": 100.0,
+      "profiler": null
+    },
+    {
+      "config": "dp2_tp2",
+      "dp": 2,
+      "tp": 2,
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "json_path": "reports/parallel_sweep/dp2_tp2.json",
+      "returncode": 0,
+      "prefill_tok_s_mean": 35378.7487,
+      "decode_tok_s_mean": 3499.8627,
+      "end_to_end_tok_s_mean": 2314.5657,
+      "ttft_ms_mean": 2260.5736,
+      "tpot_ms_mean": 45.1586,
+      "gpu_peak_memory_mb": 22803.0,
+      "gpu_peak_util_pct": 100.0,
+      "profiler": null
+    },
+    {
+      "config": "dp4_tp1",
+      "dp": 4,
+      "tp": 1,
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "json_path": "reports/parallel_sweep/dp4_tp1.json",
+      "returncode": 0,
+      "prefill_tok_s_mean": 54488.2905,
+      "decode_tok_s_mean": 3636.1307,
+      "end_to_end_tok_s_mean": 2577.5224,
+      "ttft_ms_mean": 1519.8663,
+      "tpot_ms_mean": 32.5491,
+      "gpu_peak_memory_mb": 22187.0,
+      "gpu_peak_util_pct": 93.0,
+      "profiler": null
+    }
+  ]
+}

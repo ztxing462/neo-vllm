@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "label": "online",
+    "endpoint": "tcp://127.0.0.1:8000",
+    "dataset": "./data/CNNDM.jsonl",
+    "input_mode": "prompt",
+    "stream": true,
+    "tokenizer_mode": "hf",
+    "max_samples": 200,
+    "max_tokens": 64,
+    "temperature": 0.0,
+    "concurrency_sweep": [
+      1,
+      8,
+      16,
+      32,
+      256
+    ],
+    "timestamp": 1773562637
+  },
+  "runs": [
+    {
+      "label": "online",
+      "endpoint": "tcp://127.0.0.1:8000",
+      "concurrency": 1,
+      "stream": true,
+      "input_mode": "prompt",
+      "num_requests": 200,
+      "completed": 200,
+      "failed": 0,
+      "success_rate": 100.0,
+      "wall_time_s": 150.73032128810883,
+      "throughput_req_s": 1.3268730424697772,
+      "prompt_tokens": 172889,
+      "completion_tokens": 12795,
+      "total_tokens": 185684,
+      "prompt_tokens_s": 1147.0087671977867,
+      "completion_tokens_s": 84.88670289200401,
+      "total_tokens_s": 1231.8954700897907,
+      "avg_prompt_tokens": 864.445,
+      "avg_completion_tokens": 63.975,
+      "avg_chunks": 64.0,
+      "latency_ms": {
+        "avg": 752.715756893158,
+        "p50": 750.4341201856732,
+        "p95": 811.2244758754969,
+        "p99": 842.730471715331
+      },
+      "ttft_ms": {
+        "avg": 83.86379331350327,
+        "p50": 82.2985963895917,
+        "p95": 138.54184821248055,
+        "p99": 173.51322824135423
+      },
+      "gpu": null,
+      "by_category": {
+        "summarization": {
+          "count": 200,
+          "avg_latency_ms": 752.715756893158,
+          "avg_ttft_ms": 83.86379331350327
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "online",
+      "endpoint": "tcp://127.0.0.1:8000",
+      "concurrency": 8,
+      "stream": true,
+      "input_mode": "prompt",
+      "num_requests": 200,
+      "completed": 200,
+      "failed": 0,
+      "success_rate": 100.0,
+      "wall_time_s": 31.095595670863986,
+      "throughput_req_s": 6.431779024815286,
+      "prompt_tokens": 172889,
+      "completion_tokens": 12795,
+      "total_tokens": 185684,
+      "prompt_tokens_s": 5559.91921910645,
+      "completion_tokens_s": 411.47306311255795,
+      "total_tokens_s": 5971.392282219008,
+      "avg_prompt_tokens": 864.445,
+      "avg_completion_tokens": 63.975,
+      "avg_chunks": 64.0,
+      "latency_ms": {
+        "avg": 1241.4334861654788,
+        "p50": 1244.0263601019979,
+        "p95": 1445.620844233781,
+        "p99": 1457.4728165380657
+      },
+      "ttft_ms": {
+        "avg": 488.73527157120407,
+        "p50": 460.46803891658783,
+        "p95": 688.6287395842373,
+        "p99": 699.6437549032271
+      },
+      "gpu": null,
+      "by_category": {
+        "summarization": {
+          "count": 200,
+          "avg_latency_ms": 1241.4334861654788,
+          "avg_ttft_ms": 488.73527157120407
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "online",
+      "endpoint": "tcp://127.0.0.1:8000",
+      "concurrency": 16,
+      "stream": true,
+      "input_mode": "prompt",
+      "num_requests": 200,
+      "completed": 200,
+      "failed": 0,
+      "success_rate": 100.0,
+      "wall_time_s": 22.70573882199824,
+      "throughput_req_s": 8.808345835733471,
+      "prompt_tokens": 172889,
+      "completion_tokens": 12795,
+      "total_tokens": 185684,
+      "prompt_tokens_s": 7614.330515970621,
+      "completion_tokens_s": 563.5139248410488,
+      "total_tokens_s": 8177.844440811669,
+      "avg_prompt_tokens": 864.445,
+      "avg_completion_tokens": 63.975,
+      "avg_chunks": 64.0,
+      "latency_ms": {
+        "avg": 1765.2275449503213,
+        "p50": 1752.4649314582348,
+        "p95": 2148.2242547906935,
+        "p99": 2150.5119809880853
+      },
+      "ttft_ms": {
+        "avg": 726.9137642811984,
+        "p50": 699.1939982399344,
+        "p95": 1232.7521127648652,
+        "p99": 1300.2085302770138
+      },
+      "gpu": null,
+      "by_category": {
+        "summarization": {
+          "count": 200,
+          "avg_latency_ms": 1765.2275449503213,
+          "avg_ttft_ms": 726.9137642811984
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "online",
+      "endpoint": "tcp://127.0.0.1:8000",
+      "concurrency": 32,
+      "stream": true,
+      "input_mode": "prompt",
+      "num_requests": 200,
+      "completed": 200,
+      "failed": 0,
+      "success_rate": 100.0,
+      "wall_time_s": 19.676420271396637,
+      "throughput_req_s": 10.164450506819955,
+      "prompt_tokens": 172889,
+      "completion_tokens": 12795,
+      "total_tokens": 185684,
+      "prompt_tokens_s": 8786.608418367976,
+      "completion_tokens_s": 650.2707211738067,
+      "total_tokens_s": 9436.879139541783,
+      "avg_prompt_tokens": 864.445,
+      "avg_completion_tokens": 63.975,
+      "avg_chunks": 64.0,
+      "latency_ms": {
+        "avg": 2997.5187169387937,
+        "p50": 2912.114546634257,
+        "p95": 3695.186695549637,
+        "p99": 3703.332756701857
+      },
+      "ttft_ms": {
+        "avg": 1201.241900390014,
+        "p50": 1299.6897930279374,
+        "p95": 2068.1971539743245,
+        "p99": 2526.166348308325
+      },
+      "gpu": null,
+      "by_category": {
+        "summarization": {
+          "count": 200,
+          "avg_latency_ms": 2997.5187169387937,
+          "avg_ttft_ms": 1201.241900390014
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "online",
+      "endpoint": "tcp://127.0.0.1:8000",
+      "concurrency": 256,
+      "stream": true,
+      "input_mode": "prompt",
+      "num_requests": 200,
+      "completed": 0,
+      "failed": 200,
+      "success_rate": 0.0,
+      "wall_time_s": 60.272495318204165,
+      "throughput_req_s": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "prompt_tokens_s": 0.0,
+      "completion_tokens_s": 0.0,
+      "total_tokens_s": 0.0,
+      "avg_prompt_tokens": 0.0,
+      "avg_completion_tokens": 0.0,
+      "avg_chunks": 0.0,
+      "latency_ms": {
+        "avg": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0
+      },
+      "ttft_ms": {
+        "avg": null,
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "gpu": null,
+      "by_category": {},
+      "errors": [
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}",
+        "{\"message\": \"Traceback (most recent call last):\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/online_engine.py\\\", line 198, in _run_loop\\n    step_outputs, _ = engine.step_incremental()\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/llm_engine.py\\\", line 60, in step_incremental\\n    scheduled_batches = self.scheduler.schedule_batches()\\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 57, in schedule_batches\\n    seqs, is_prefill = self._default_schedule()\\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/scheduler.py\\\", line 99, in _default_schedule\\n    self.block_manager.may_append(seq)\\n  File \\\"/root/code/nano-vllm-speculative-decoding-main-2/nanovllm/engine/block_manager.py\\\", line 169, in may_append\\n    last_block = self.blocks[block_table[-1]]\\n                             ~~~~~~~~~~~^^^^\\nIndexError: list index out of range\\n\", \"type\": \"server_error\"}"
+      ]
+    }
+  ]
+}

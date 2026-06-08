@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "label": "online",
+    "endpoint": "tcp://127.0.0.1:8000",
+    "dataset": "./data/HumanEval.jsonl",
+    "input_mode": "prompt",
+    "stream": true,
+    "tokenizer_mode": "hf",
+    "max_samples": 164,
+    "max_tokens": 64,
+    "temperature": 0.0,
+    "concurrency_sweep": [
+      1,
+      8,
+      16
+    ],
+    "timestamp": 1773561527
+  },
+  "runs": [
+    {
+      "label": "online",
+      "endpoint": "tcp://127.0.0.1:8000",
+      "concurrency": 1,
+      "stream": true,
+      "input_mode": "prompt",
+      "num_requests": 164,
+      "completed": 164,
+      "failed": 0,
+      "success_rate": 100.0,
+      "wall_time_s": 115.28929204493761,
+      "throughput_req_s": 1.422508518276579,
+      "prompt_tokens": 24156,
+      "completion_tokens": 10496,
+      "total_tokens": 34652,
+      "prompt_tokens_s": 209.52509614322588,
+      "completion_tokens_s": 91.04054516970106,
+      "total_tokens_s": 300.56564131292697,
+      "avg_prompt_tokens": 147.29268292682926,
+      "avg_completion_tokens": 64.0,
+      "avg_chunks": 64.0,
+      "latency_ms": {
+        "avg": 702.1526367539858,
+        "p50": 700.4944691434503,
+        "p95": 711.0414157621562,
+        "p99": 718.4003465436399
+      },
+      "ttft_ms": {
+        "avg": 34.69514676437872,
+        "p50": 31.622231006622314,
+        "p95": 46.75419656559825,
+        "p99": 50.84093773737554
+      },
+      "gpu": null,
+      "by_category": {
+        "code": {
+          "count": 164,
+          "avg_latency_ms": 702.1526367539858,
+          "avg_ttft_ms": 34.69514676437872
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "online",
+      "endpoint": "tcp://127.0.0.1:8000",
+      "concurrency": 8,
+      "stream": true,
+      "input_mode": "prompt",
+      "num_requests": 164,
+      "completed": 164,
+      "failed": 0,
+      "success_rate": 100.0,
+      "wall_time_s": 17.023864839226007,
+      "throughput_req_s": 9.633535131347783,
+      "prompt_tokens": 24156,
+      "completion_tokens": 10496,
+      "total_tokens": 34652,
+      "prompt_tokens_s": 1418.9492355660793,
+      "completion_tokens_s": 616.5462484062581,
+      "total_tokens_s": 2035.4954839723373,
+      "avg_prompt_tokens": 147.29268292682926,
+      "avg_completion_tokens": 64.0,
+      "avg_chunks": 64.0,
+      "latency_ms": {
+        "avg": 809.8691586950204,
+        "p50": 807.0745952427387,
+        "p95": 843.6812851577997,
+        "p99": 846.1489904299378
+      },
+      "ttft_ms": {
+        "avg": 97.87225157658501,
+        "p50": 93.62176433205605,
+        "p95": 129.74203703925014,
+        "p99": 130.53311677649617
+      },
+      "gpu": null,
+      "by_category": {
+        "code": {
+          "count": 164,
+          "avg_latency_ms": 809.8691586950204,
+          "avg_ttft_ms": 97.87225157658501
+        }
+      },
+      "errors": []
+    },
+    {
+      "label": "online",
+      "endpoint": "tcp://127.0.0.1:8000",
+      "concurrency": 16,
+      "stream": true,
+      "input_mode": "prompt",
+      "num_requests": 164,
+      "completed": 164,
+      "failed": 0,
+      "success_rate": 100.0,
+      "wall_time_s": 10.070206087082624,
+      "throughput_req_s": 16.28566472044381,
+      "prompt_tokens": 24156,
+      "completion_tokens": 10496,
+      "total_tokens": 34652,
+      "prompt_tokens_s": 2398.7592499209795,
+      "completion_tokens_s": 1042.2825421084037,
+      "total_tokens_s": 3441.0417920293835,
+      "avg_prompt_tokens": 147.29268292682926,
+      "avg_completion_tokens": 64.0,
+      "avg_chunks": 64.0,
+      "latency_ms": {
+        "avg": 923.191056950245,
+        "p50": 943.7318509444594,
+        "p95": 976.0263916105032,
+        "p99": 977.3136689700186
+      },
+      "ttft_ms": {
+        "avg": 142.5144116893956,
+        "p50": 118.23292542248964,
+        "p95": 223.86387819424272,
+        "p99": 238.97379636764526
+      },
+      "gpu": null,
+      "by_category": {
+        "code": {
+          "count": 164,
+          "avg_latency_ms": 923.191056950245,
+          "avg_ttft_ms": 142.5144116893956
+        }
+      },
+      "errors": []
+    }
+  ]
+}
